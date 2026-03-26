@@ -1,0 +1,13 @@
+knowledge_docs_dir: ../knowledge-docs
+chroma_persist_dir: ./output/chroma
+api:
+  enabled: true
+  host: 127.0.0.1
+  port: 9001
+embedding:
+  base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+  api_key: replace-with-real-key
+  model: gemini-embedding-001
+chunk_size: 600
+chunk_overlap: 100
+top_k: 5

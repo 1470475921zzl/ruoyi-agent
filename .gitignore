@@ -1,0 +1,12 @@
+local-backend.log
+*.log
+
+python-langchain-pipeline/config/settings.yaml
+python-langchain-pipeline/.venv/
+python-langchain-pipeline/.pytest_cache/
+python-langchain-pipeline/__pycache__/
+python-langchain-pipeline/**/*.pyc
+python-langchain-pipeline/**/*.pyo
+python-langchain-pipeline/**/*.pyd
+python-langchain-pipeline/**/*.egg-info/
+python-langchain-pipeline/output/
